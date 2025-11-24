@@ -1,0 +1,40 @@
+#bTheme{
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    cursor: pointer;
+}
+
+/*Centrar el texto*/
+.centered{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Altura completa de la ventana */
+    text-align: center;
+    margin: auto;
+}
+/*creando el tema oscuro*/
+.dark-mode{
+    background-color: black;
+    color: #fff;
+}
+
+/*crando el tema claro*/
+
+.light-mode {
+    background-color: #fff;
+    color: black;
+}
+
+/*centrado del parrafo*/
+.centered {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100hv;
+    text-align: center;
+}
