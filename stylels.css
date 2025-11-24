@@ -38,3 +38,13 @@
     height: 100hv;
     text-align: center;
 }
+
+/*boton*/
+body.light-mode #bTheme{
+    background-color: black;
+    box-shadow: black 0px 0px 10px;
+}
+body.dark-mode #bTheme{
+    background-color: white;
+    box-shadow: white;
+}
